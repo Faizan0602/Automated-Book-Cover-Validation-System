@@ -1,7 +1,8 @@
 venv/
 __pycache__/
-.env
-uploads/
-outputs/
-logs/
 *.pyc
+credentials.json
+token.json
+outputs/
+uploads/
+.env
